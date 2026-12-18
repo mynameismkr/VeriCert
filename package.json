@@ -1,0 +1,21 @@
+{
+  "name": "vericert",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia"
+  },
+  "devDependencies": {
+    "hardhat": "2.26.3",
+    "@openzeppelin/contracts": "5.2.0",
+    "dotenv": "16.4.7",
+    "@nomicfoundation/hardhat-ethers": "3.0.8",
+    "@nomicfoundation/hardhat-chai-matchers": "2.0.8",
+    "@nomicfoundation/hardhat-verify": "2.0.14",
+    "ethers": "6.13.5",
+    "chai": "4.5.0"
+  }
+}
