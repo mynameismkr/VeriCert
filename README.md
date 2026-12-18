@@ -307,7 +307,7 @@ Team 23
 
 Team Member	Contribution
 Raffy Md Mehedi Khan	Project development, blockchain integration and deployment
-Islam Tanvir Al	Contribution to be documented
+Islam Tanvir AL	Contribution to be documented
 
 Additional members and individual contributions will be recorded according to their completed work and GitHub contribution history.
 
