@@ -27,5 +27,4 @@ flowchart TD
 ## Security
 No funds handled. AccessControl restricts issuance and issuer management. Admin can revoke any certificate; active original issuer can revoke its own. Duplicate and zero hashes rejected. PDF exact bytes matter; re-exporting a visually identical PDF may fail verification. Public hashes and wallet addresses are not confidential. RPC failures are not evidence of invalid credentials. Admin compromise remains a risk; production would require stronger governance. Event scanning is intended for a small demo registry, not production scale.
 
-## Team
-Six members should own real changes and commit under their own accounts: registry, permissions, UI, wallet/events, tests/deployment, IPFS/docs/pitch. Do not fabricate commit history.
+## Team 23
